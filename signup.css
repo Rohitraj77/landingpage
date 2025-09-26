@@ -1,0 +1,31 @@
+body{
+    background-image: linear-gradient(to right,black,darkred,black);
+    
+}
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.whole{
+    background-image: linear-gradient(#DEDDDB);
+    width: 400px;
+    align-items: center;
+    margin-top: 55px;
+    margin-bottom: 55px;
+    border-radius: 20px;
+    box-shadow: 20px;
+}
+.comm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+button{
+    background-image:linear-gradient(darkred);
+    color: #DEDDDB;
+}
